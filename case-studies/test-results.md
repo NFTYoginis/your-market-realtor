@@ -219,14 +219,3 @@ Minor refinements to the universal files based on what testing surfaced:
 *(Not run in v1 due to time. Recommended for v2.)*
 
 A 30-minute paper test of `frameworks/international-buyers.md` on Toronto, Vancouver, or Miami — without populating a full case study — would stress-test the wedge framework specifically against a third international market. This is not portability validation (already proven by Jerusalem + Novato); it's depth validation for the wedge.
-
----
-
-## Post-submission validation
-
-Real-environment cold testing follows v1 ship:
-
-- **Gabi's father (Jerusalem agent):** drop the deliverable into a Claude Project, populate `region/` from `case-studies/jerusalem/region/`, run real listings/matches/pricings on actual current properties.
-- **Gabi's friend (Novato agent):** same process, with `case-studies/novato/region/`.
-
-Real findings feed v2.
