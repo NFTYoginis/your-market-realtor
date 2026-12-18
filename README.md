@@ -291,15 +291,6 @@ Plain markdown files in folders. No code, no install, no API keys, no monthly co
 
 The architecture is called **Interpretable Context Methodology (ICM)** — folders as architecture, files as the program. If you're a developer or curious about the mechanics, the routing logic in `specialist/rules.md` and the framework files in `specialist/reference/frameworks/` show how each request gets only the files it needs.
 
-For a deep technical walkthrough, see [`docs/v1-to-v2-spec.md`](docs/v1-to-v2-spec.md).
-
-## Documentation
-
-- [`docs/v1-to-v2-spec.md`](docs/v1-to-v2-spec.md) — full architectural spec and v1→v2 changelog
-- [`docs/press-kit.md`](docs/press-kit.md) — title, descriptions, image prompts, talking points
-- [`docs/cold-test-brief.md`](docs/cold-test-brief.md) — for practicing agents running validation
-- [`docs/media-outreach-kit.md`](docs/media-outreach-kit.md) — pitches and press materials
-
 ## v1
 
 v1 lives at [github.com/NFTYoginis/realtor-copilot](https://github.com/NFTYoginis/realtor-copilot) — three jobs, no welcome menu, no services lookup, no showing notes. v2 is a clean superset.
